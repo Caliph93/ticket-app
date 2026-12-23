@@ -67,6 +67,8 @@ jobs:
           ls -d build-tools/* platforms/*
 
       - name: Build APK
+        env:
+          PIP_CONSTRAINT: ${{ github.workspace }}/.github/constraints.txt
         run: buildozer android debug
 
       - name: Upload APK

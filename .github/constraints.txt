@@ -1,0 +1,3 @@
+# requests 2.25.x is the last version that uses pure-Python chardet instead of
+# compiled charset-normalizer, which p4a cannot install as a pure Python module.
+requests==2.25.1
