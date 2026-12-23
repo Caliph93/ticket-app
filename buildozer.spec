@@ -27,6 +27,8 @@ android.ndk = 25b
 android.ndk_api = 24
 android.archs = arm64-v8a
 android.accept_sdk_license = True
+# Packages are preinstalled in CI (latest preview build-tools breaks sdkmanager)
+android.skip_update = True
 
 p4a.bootstrap = sdl2
 
